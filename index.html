@@ -1,0 +1,6 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FastDL HL2DM</title>
+<style>body{font:18px/1.6 system-ui;background:#16181d;color:#eee;max-width:680px;margin:10vh auto;padding:0 20px}code{display:block;background:#262a33;padding:14px;border-radius:8px;overflow-wrap:anywhere;color:#ffb84d}a{color:#ffb84d}</style></head><body>
+<h1>FastDL en ligne</h1><p id="r">Test du fichier de la carte…</p><p>Ligne à mettre dans <b>server.cfg</b> :</p><code id="c"></code>
+<p>Carte : <a href="maps/gm_flatgrass_hdr.bsp">gm_flatgrass_hdr.bsp</a></p>
+<script>const u=location.href.replace(/index\.html.*$|[?#].*$/,'').replace(/\/?$/,'/');document.getElementById('c').textContent='sv_downloadurl "'+u+'"';
+fetch('maps/gm_flatgrass_hdr.bsp.bz2',{method:'HEAD'}).then(r=>document.getElementById('r').textContent=r.ok?'✅ La carte est bien en ligne.':'❌ Carte introuvable : vérifie que le dossier maps est bien envoyé.').catch(()=>document.getElementById('r').textContent='❌ Ouvre cette page depuis le site, pas depuis ton PC.')</script></body></html>
